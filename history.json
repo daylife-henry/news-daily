@@ -1,496 +1,6 @@
 {
   "records": [
     {
-      "date": "2026-11-17",
-      "title": "ersinkoc/phonebox",
-      "normalized_title": "ersinkoc/phonebox",
-      "url": "https://github.com/ersinkoc/phonebox",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "WoYun520/gif-factory",
-      "normalized_title": "woyun520/gif-factory",
-      "url": "https://github.com/WoYun520/gif-factory",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "janestreet/agent_skills",
-      "normalized_title": "janestreet/agent_skills",
-      "url": "https://github.com/janestreet/agent_skills",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Minireel/HGhub",
-      "normalized_title": "minireel/hghub",
-      "url": "https://github.com/Minireel/HGhub",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "huamidev/GestaltX",
-      "normalized_title": "huamidev/gestaltx",
-      "url": "https://github.com/huamidev/GestaltX",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "KKKKhazix/agent-autoloop",
-      "normalized_title": "kkkkhazix/agent-autoloop",
-      "url": "https://github.com/KKKKhazix/agent-autoloop",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "deepseek-ai/chat-demo",
-      "normalized_title": "deepseek-ai/chat-demo",
-      "url": "https://github.com/deepseek-ai/chat-demo",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "tangerineturtle1/NX2navi",
-      "normalized_title": "tangerineturtle1/nx2navi",
-      "url": "https://github.com/tangerineturtle1/NX2navi",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "shanselman/gputaskman",
-      "normalized_title": "shanselman/gputaskman",
-      "url": "https://github.com/shanselman/gputaskman",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "jhaizhou-ops/S2Arm",
-      "normalized_title": "jhaizhou-ops/s2arm",
-      "url": "https://github.com/jhaizhou-ops/S2Arm",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "APEC峰会有哪些领导人参加",
-      "normalized_title": "apec峰会有哪些领导人参加",
-      "url": "https://www.douyin.com/search/APEC%E5%B3%B0%E4%BC%9A%E6%9C%89%E5%93%AA%E4%BA%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%8F%82%E5%8A%A0?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "抄抄老吃家的过冬美食清单",
-      "normalized_title": "抄抄老吃家的过冬美食清单",
-      "url": "https://www.douyin.com/search/%E6%8A%84%E6%8A%84%E8%80%81%E5%90%83%E5%AE%B6%E7%9A%84%E8%BF%87%E5%86%AC%E7%BE%8E%E9%A3%9F%E6%B8%85%E5%8D%95?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "鲲鹏乘势共赴亚太之约",
-      "normalized_title": "鲲鹏乘势共赴亚太之约",
-      "url": "https://www.douyin.com/search/%E9%B2%B2%E9%B9%8F%E4%B9%98%E5%8A%BF%E5%85%B1%E8%B5%B4%E4%BA%9A%E5%A4%AA%E4%B9%8B%E7%BA%A6?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "在深圳读懂APEC中国故事",
-      "normalized_title": "在深圳读懂apec中国故事",
-      "url": "https://www.douyin.com/search/%E5%9C%A8%E6%B7%B1%E5%9C%B3%E8%AF%BB%E6%87%82APEC%E4%B8%AD%E5%9B%BD%E6%95%85%E4%BA%8B?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "贵州辣卤会惩罚每一个嘴硬的人",
-      "normalized_title": "贵州辣卤会惩罚每一个嘴硬的人",
-      "url": "https://www.douyin.com/search/%E8%B4%B5%E5%B7%9E%E8%BE%A3%E5%8D%A4%E4%BC%9A%E6%83%A9%E7%BD%9A%E6%AF%8F%E4%B8%80%E4%B8%AA%E5%98%B4%E7%A1%AC%E7%9A%84%E4%BA%BA?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "东营观鸟浪全攻略",
-      "normalized_title": "东营观鸟浪全攻略",
-      "url": "https://www.douyin.com/search/%E4%B8%9C%E8%90%A5%E8%A7%82%E9%B8%9F%E6%B5%AA%E5%85%A8%E6%94%BB%E7%95%A5?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "76人135:123战胜篮网",
-      "normalized_title": "76人135123战胜篮网",
-      "url": "https://www.douyin.com/search/76%E4%BA%BA135%3A123%E6%88%98%E8%83%9C%E7%AF%AE%E7%BD%91?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "APEC参会嘉宾陆续抵达深圳",
-      "normalized_title": "apec参会嘉宾陆续抵达深圳",
-      "url": "https://www.douyin.com/search/APEC%E5%8F%82%E4%BC%9A%E5%98%89%E5%AE%BE%E9%99%86%E7%BB%AD%E6%8A%B5%E8%BE%BE%E6%B7%B1%E5%9C%B3?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "APEC区域经济增长高于预期",
-      "normalized_title": "apec区域经济增长高于预期",
-      "url": "https://www.douyin.com/search/APEC%E5%8C%BA%E5%9F%9F%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E9%AB%98%E4%BA%8E%E9%A2%84%E6%9C%9F?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "别让谣言骗了你",
-      "normalized_title": "别让谣言骗了你",
-      "url": "https://www.douyin.com/search/%E5%88%AB%E8%AE%A9%E8%B0%A3%E8%A8%80%E9%AA%97%E4%BA%86%E4%BD%A0?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "俄美运输机已率先抵达深圳",
-      "normalized_title": "俄美运输机已率先抵达深圳",
-      "url": "https://www.toutiao.com/trending/7708657375682707483/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "APEC“中国年”经贸成果丰硕",
-      "normalized_title": "apec中国年经贸成果丰硕",
-      "url": "https://www.toutiao.com/trending/7708221528479141395/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "深圳APEC主持人阵容拉满",
-      "normalized_title": "深圳apec主持人阵容拉满",
-      "url": "https://www.toutiao.com/trending/7707948669395599396/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "越南留学生穿特色服饰迎外宾",
-      "normalized_title": "越南留学生穿特色服饰迎外宾",
-      "url": "https://www.toutiao.com/trending/7708959715769991731/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "法国总统候选人回应遭以禁止入境",
-      "normalized_title": "法国总统候选人回应遭以禁止入境",
-      "url": "https://www.toutiao.com/trending/7708343514060440074/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "特朗普宣布即将访华 将与中俄元首会晤",
-      "normalized_title": "特朗普宣布即将访华将与中俄元首会晤",
-      "url": "https://www.toutiao.com/trending/7708922337889881642/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "APEC工商领导人峰会李彦宏曾毓群同台",
-      "normalized_title": "apec工商领导人峰会李彦宏曾毓群同台",
-      "url": "https://www.toutiao.com/trending/7708982349085704754/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "透过深圳看开放包容的中国",
-      "normalized_title": "透过深圳看开放包容的中国",
-      "url": "https://www.toutiao.com/trending/7708754939106885651/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "特朗普将成首位到访深圳的在任美总统",
-      "normalized_title": "特朗普将成首位到访深圳的在任美总统",
-      "url": "https://www.toutiao.com/trending/7707948105454501931/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "《慌啥子嘛》为什么让成年人破防",
-      "normalized_title": "慌啥子嘛为什么让成年人破防",
-      "url": "https://www.toutiao.com/trending/7708448654189642250/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Noniv/abyssal-garden",
-      "normalized_title": "noniv/abyssal-garden",
-      "url": "https://github.com/Noniv/abyssal-garden",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "krisgfx9/Wireless-Device-Battery-Monitor",
-      "normalized_title": "krisgfx9/wireless-device-battery-monitor",
-      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "janestreet/agent_skills",
-      "normalized_title": "janestreet/agent_skills",
-      "url": "https://github.com/janestreet/agent_skills",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Minireel/HGhub",
-      "normalized_title": "minireel/hghub",
-      "url": "https://github.com/Minireel/HGhub",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "huamidev/GestaltX",
-      "normalized_title": "huamidev/gestaltx",
-      "url": "https://github.com/huamidev/GestaltX",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "KKKKhazix/agent-autoloop",
-      "normalized_title": "kkkkhazix/agent-autoloop",
-      "url": "https://github.com/KKKKhazix/agent-autoloop",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "deepseek-ai/chat-demo",
-      "normalized_title": "deepseek-ai/chat-demo",
-      "url": "https://github.com/deepseek-ai/chat-demo",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "tangerineturtle1/NX2navi",
-      "normalized_title": "tangerineturtle1/nx2navi",
-      "url": "https://github.com/tangerineturtle1/NX2navi",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "shanselman/gputaskman",
-      "normalized_title": "shanselman/gputaskman",
-      "url": "https://github.com/shanselman/gputaskman",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "jhaizhou-ops/S2Arm",
-      "normalized_title": "jhaizhou-ops/s2arm",
-      "url": "https://github.com/jhaizhou-ops/S2Arm",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "国足2:2战平巴林",
-      "normalized_title": "国足22战平巴林",
-      "url": "https://www.douyin.com/search/%E5%9B%BD%E8%B6%B32%3A2%E6%88%98%E5%B9%B3%E5%B7%B4%E6%9E%97?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "APEC是什么",
-      "normalized_title": "apec是什么",
-      "url": "https://www.douyin.com/search/APEC%E6%98%AF%E4%BB%80%E4%B9%88?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "日本就俄军机疑似入境提出抗议",
-      "normalized_title": "日本就俄军机疑似入境提出抗议",
-      "url": "https://www.douyin.com/search/%E6%97%A5%E6%9C%AC%E5%B0%B1%E4%BF%84%E5%86%9B%E6%9C%BA%E7%96%91%E4%BC%BC%E5%85%A5%E5%A2%83%E6%8F%90%E5%87%BA%E6%8A%97%E8%AE%AE?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "辣皮子牛肋排香迷糊了",
-      "normalized_title": "辣皮子牛肋排香迷糊了",
-      "url": "https://www.douyin.com/search/%E8%BE%A3%E7%9A%AE%E5%AD%90%E7%89%9B%E8%82%8B%E6%8E%92%E9%A6%99%E8%BF%B7%E7%B3%8A%E4%BA%86?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "赴鹏城之约 寻合作答案",
-      "normalized_title": "赴鹏城之约寻合作答案",
-      "url": "https://www.douyin.com/search/%E8%B5%B4%E9%B9%8F%E5%9F%8E%E4%B9%8B%E7%BA%A6%20%E5%AF%BB%E5%90%88%E4%BD%9C%E7%AD%94%E6%A1%88?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "APEC媒体中心餐食出圈",
-      "normalized_title": "apec媒体中心餐食出圈",
-      "url": "https://www.douyin.com/search/APEC%E5%AA%92%E4%BD%93%E4%B8%AD%E5%BF%83%E9%A4%90%E9%A3%9F%E5%87%BA%E5%9C%88?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "特朗普启程亚洲行",
-      "normalized_title": "特朗普启程亚洲行",
-      "url": "https://www.douyin.com/search/%E7%89%B9%E6%9C%97%E6%99%AE%E5%90%AF%E7%A8%8B%E4%BA%9A%E6%B4%B2%E8%A1%8C?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "媒体：特朗普将于18日晚抵达深圳",
-      "normalized_title": "媒体特朗普将于18日晚抵达深圳",
-      "url": "https://www.douyin.com/search/%E5%AA%92%E4%BD%93%EF%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%86%E4%BA%8E18%E6%97%A5%E6%99%9A%E6%8A%B5%E8%BE%BE%E6%B7%B1%E5%9C%B3?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "暖冬来碗能熬出油的敖汉小米",
-      "normalized_title": "暖冬来碗能熬出油的敖汉小米",
-      "url": "https://www.douyin.com/search/%E6%9A%96%E5%86%AC%E6%9D%A5%E7%A2%97%E8%83%BD%E7%86%AC%E5%87%BA%E6%B2%B9%E7%9A%84%E6%95%96%E6%B1%89%E5%B0%8F%E7%B1%B3?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "慌啥子嘛教学来了",
-      "normalized_title": "慌啥子嘛教学来了",
-      "url": "https://www.douyin.com/search/%E6%85%8C%E5%95%A5%E5%AD%90%E5%98%9B%E6%95%99%E5%AD%A6%E6%9D%A5%E4%BA%86?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "深圳市民给APEC晚宴疯狂安利猪脚饭",
-      "normalized_title": "深圳市民给apec晚宴疯狂安利猪脚饭",
-      "url": "https://www.toutiao.com/trending/7708571384561074203/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "女子得知被抱养辞职回农村陪养父母",
-      "normalized_title": "女子得知被抱养辞职回农村陪养父母",
-      "url": "https://www.toutiao.com/trending/7708679240157364745/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "APEC工商领导人峰会今天聚焦哪些议题",
-      "normalized_title": "apec工商领导人峰会今天聚焦哪些议题",
-      "url": "https://www.toutiao.com/trending/7708221528491658793/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "小米回应雷军APEC发言紧张",
-      "normalized_title": "小米回应雷军apec发言紧张",
-      "url": "https://www.toutiao.com/trending/7709069286127910921/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "泰国正大集团董事长想买中国的电",
-      "normalized_title": "泰国正大集团董事长想买中国的电",
-      "url": "https://www.toutiao.com/trending/7709020417364771354/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "身体有这些异常很可能是血管堵了",
-      "normalized_title": "身体有这些异常很可能是血管堵了",
-      "url": "https://www.toutiao.com/trending/7708765966666072073/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "董明珠称格力已研发机器人十几年",
-      "normalized_title": "董明珠称格力已研发机器人十几年",
-      "url": "https://www.toutiao.com/trending/7709085700368908851/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "深圳以暖心服务迎接亚太宾客",
-      "normalized_title": "深圳以暖心服务迎接亚太宾客",
-      "url": "https://www.toutiao.com/trending/7708734959909158954/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "特朗普戴红领带开启亚洲行",
-      "normalized_title": "特朗普戴红领带开启亚洲行",
-      "url": "https://www.toutiao.com/trending/7708275191583080502/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "小米辟谣汽车召回短信",
-      "normalized_title": "小米辟谣汽车召回短信",
-      "url": "https://www.toutiao.com/trending/7708441725144137782/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "janestreet/agent_skills",
-      "normalized_title": "janestreet/agent_skills",
-      "url": "https://github.com/janestreet/agent_skills",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Minireel/HGhub",
-      "normalized_title": "minireel/hghub",
-      "url": "https://github.com/Minireel/HGhub",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "huamidev/GestaltX",
-      "normalized_title": "huamidev/gestaltx",
-      "url": "https://github.com/huamidev/GestaltX",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "KKKKhazix/agent-autoloop",
-      "normalized_title": "kkkkhazix/agent-autoloop",
-      "url": "https://github.com/KKKKhazix/agent-autoloop",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "deepseek-ai/chat-demo",
-      "normalized_title": "deepseek-ai/chat-demo",
-      "url": "https://github.com/deepseek-ai/chat-demo",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "tangerineturtle1/NX2navi",
-      "normalized_title": "tangerineturtle1/nx2navi",
-      "url": "https://github.com/tangerineturtle1/NX2navi",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "shanselman/gputaskman",
-      "normalized_title": "shanselman/gputaskman",
-      "url": "https://github.com/shanselman/gputaskman",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "jhaizhou-ops/S2Arm",
-      "normalized_title": "jhaizhou-ops/s2arm",
-      "url": "https://github.com/jhaizhou-ops/S2Arm",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "JenkinWoo/sheeridVerify",
-      "normalized_title": "jenkinwoo/sheeridverify",
-      "url": "https://github.com/JenkinWoo/sheeridVerify",
-      "source": "github"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "govijr/terminal-mac",
-      "normalized_title": "govijr/terminal-mac",
-      "url": "https://github.com/govijr/terminal-mac",
-      "source": "github"
-    },
-    {
       "date": "2026-11-18",
       "title": "普京抵达深圳",
       "normalized_title": "普京抵达深圳",
@@ -18003,79 +17513,219 @@
       "normalized_title": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox",
       "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "吴宜泽4:0张安达",
+      "normalized_title": "吴宜泽40张安达",
+      "url": "https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD4%3A0%E5%BC%A0%E5%AE%89%E8%BE%BE?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "苹果收紧Apple账户限制",
+      "normalized_title": "苹果收紧apple账户限制",
+      "url": "https://www.douyin.com/search/%E8%8B%B9%E6%9E%9C%E6%94%B6%E7%B4%A7Apple%E8%B4%A6%E6%88%B7%E9%99%90%E5%88%B6?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "今年粮食总产量1.4447万亿斤",
+      "normalized_title": "今年粮食总产量14447万亿斤",
+      "url": "https://www.douyin.com/search/%E4%BB%8A%E5%B9%B4%E7%B2%AE%E9%A3%9F%E6%80%BB%E4%BA%A7%E9%87%8F1.4447%E4%B8%87%E4%BA%BF%E6%96%A4?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "海南自贸港发布“成绩单”",
+      "normalized_title": "海南自贸港发布成绩单",
+      "url": "https://www.douyin.com/search/%E6%B5%B7%E5%8D%97%E8%87%AA%E8%B4%B8%E6%B8%AF%E5%8F%91%E5%B8%83%E2%80%9C%E6%88%90%E7%BB%A9%E5%8D%95%E2%80%9D?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "詹姆斯再现双手滑翔暴扣",
+      "normalized_title": "詹姆斯再现双手滑翔暴扣",
+      "url": "https://www.douyin.com/search/%E8%A9%B9%E5%A7%86%E6%96%AF%E5%86%8D%E7%8E%B0%E5%8F%8C%E6%89%8B%E6%BB%91%E7%BF%94%E6%9A%B4%E6%89%A3?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "明天考研",
+      "normalized_title": "明天考研",
+      "url": "https://www.douyin.com/search/%E6%98%8E%E5%A4%A9%E8%80%83%E7%A0%94?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "恩德里克公开表态希望离开皇马",
+      "normalized_title": "恩德里克公开表态希望离开皇马",
+      "url": "https://www.douyin.com/search/%E6%81%A9%E5%BE%B7%E9%87%8C%E5%85%8B%E5%85%AC%E5%BC%80%E8%A1%A8%E6%80%81%E5%B8%8C%E6%9C%9B%E7%A6%BB%E5%BC%80%E7%9A%87%E9%A9%AC?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "湄洲妈祖巡安泰国活动启幕",
+      "normalized_title": "湄洲妈祖巡安泰国活动启幕",
+      "url": "https://www.douyin.com/search/%E6%B9%84%E6%B4%B2%E5%A6%88%E7%A5%96%E5%B7%A1%E5%AE%89%E6%B3%B0%E5%9B%BD%E6%B4%BB%E5%8A%A8%E5%90%AF%E5%B9%95?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "伦纳德接受左膝关节镜手术",
+      "normalized_title": "伦纳德接受左膝关节镜手术",
+      "url": "https://www.douyin.com/search/%E4%BC%A6%E7%BA%B3%E5%BE%B7%E6%8E%A5%E5%8F%97%E5%B7%A6%E8%86%9D%E5%85%B3%E8%8A%82%E9%95%9C%E6%89%8B%E6%9C%AF?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "挑战把自己p入复联5不被发现",
+      "normalized_title": "挑战把自己p入复联5不被发现",
+      "url": "https://www.douyin.com/search/%E6%8C%91%E6%88%98%E6%8A%8A%E8%87%AA%E5%B7%B1p%E5%85%A5%E5%A4%8D%E8%81%945%E4%B8%8D%E8%A2%AB%E5%8F%91%E7%8E%B0?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "今冬首个暴雪橙警来了",
+      "normalized_title": "今冬首个暴雪橙警来了",
+      "url": "https://www.toutiao.com/trending/7720466882620476978/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "李斌：明年计划部署近200家线下门店",
+      "normalized_title": "李斌明年计划部署近200家线下门店",
+      "url": "https://www.toutiao.com/trending/7720047808249643529/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "离婚没谈拢男子踹死妻子抛尸",
+      "normalized_title": "离婚没谈拢男子踹死妻子抛尸",
+      "url": "https://www.toutiao.com/trending/7720270742377758739/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "人民日报谈百万捐款实为1毛",
+      "normalized_title": "人民日报谈百万捐款实为1毛",
+      "url": "https://www.toutiao.com/trending/7719845833092661267/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "实验显示充电器空插状态下仍在工作",
+      "normalized_title": "实验显示充电器空插状态下仍在工作",
+      "url": "https://www.toutiao.com/trending/7720477663232328230/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "专家：控制血压戴帽子很重要",
+      "normalized_title": "专家控制血压戴帽子很重要",
+      "url": "https://www.toutiao.com/trending/7719489921723859483/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "新一轮暴雪今晚抵达湖北",
+      "normalized_title": "新一轮暴雪今晚抵达湖北",
+      "url": "https://www.toutiao.com/trending/7720313468683928074/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "男子上厕所突发主动脉夹层",
+      "normalized_title": "男子上厕所突发主动脉夹层",
+      "url": "https://www.toutiao.com/trending/7720477255709540873/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "卢拉称去趟洗手间回来宣言就通过了",
+      "normalized_title": "卢拉称去趟洗手间回来宣言就通过了",
+      "url": "https://www.toutiao.com/trending/7720259969522565642/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "编造涉地震谣言 多人被处罚",
+      "normalized_title": "编造涉地震谣言多人被处罚",
+      "url": "https://www.toutiao.com/trending/7720174068556841023/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "lymvista/DeskDive",
+      "normalized_title": "lymvista/deskdive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "walidboulanouar/freefall",
+      "normalized_title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "tiann/iDroid",
+      "normalized_title": "tiann/idroid",
+      "url": "https://github.com/tiann/iDroid",
+      "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "skuza-oss/vodka",
+      "normalized_title": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "HKUDS/Game-Anything",
+      "normalized_title": "hkuds/game-anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "51bodila/all-uncensored-ai",
+      "normalized_title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "saadkamal/opensky",
+      "normalized_title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "RitOnchain/awesome-claude-trading",
+      "normalized_title": "ritonchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "normalized_title": "ace-music/ace-music-v1-flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "source": "github"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "51bodila/quant-trading-math",
+      "normalized_title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "source": "github"
     }
   ],
   "sent_titles": [
-    "ersinkoc/phonebox",
-    "woyun520/gif-factory",
-    "janestreet/agent_skills",
-    "minireel/hghub",
-    "huamidev/gestaltx",
-    "kkkkhazix/agent-autoloop",
-    "deepseek-ai/chat-demo",
-    "tangerineturtle1/nx2navi",
-    "shanselman/gputaskman",
-    "jhaizhou-ops/s2arm",
-    "apec峰会有哪些领导人参加",
-    "抄抄老吃家的过冬美食清单",
-    "鲲鹏乘势共赴亚太之约",
-    "在深圳读懂apec中国故事",
-    "贵州辣卤会惩罚每一个嘴硬的人",
-    "东营观鸟浪全攻略",
-    "76人135123战胜篮网",
-    "apec参会嘉宾陆续抵达深圳",
-    "apec区域经济增长高于预期",
-    "别让谣言骗了你",
-    "俄美运输机已率先抵达深圳",
-    "apec中国年经贸成果丰硕",
-    "深圳apec主持人阵容拉满",
-    "越南留学生穿特色服饰迎外宾",
-    "法国总统候选人回应遭以禁止入境",
-    "特朗普宣布即将访华将与中俄元首会晤",
-    "apec工商领导人峰会李彦宏曾毓群同台",
-    "透过深圳看开放包容的中国",
-    "特朗普将成首位到访深圳的在任美总统",
-    "慌啥子嘛为什么让成年人破防",
-    "noniv/abyssal-garden",
-    "krisgfx9/wireless-device-battery-monitor",
-    "janestreet/agent_skills",
-    "minireel/hghub",
-    "huamidev/gestaltx",
-    "kkkkhazix/agent-autoloop",
-    "deepseek-ai/chat-demo",
-    "tangerineturtle1/nx2navi",
-    "shanselman/gputaskman",
-    "jhaizhou-ops/s2arm",
-    "国足22战平巴林",
-    "apec是什么",
-    "日本就俄军机疑似入境提出抗议",
-    "辣皮子牛肋排香迷糊了",
-    "赴鹏城之约寻合作答案",
-    "apec媒体中心餐食出圈",
-    "特朗普启程亚洲行",
-    "媒体特朗普将于18日晚抵达深圳",
-    "暖冬来碗能熬出油的敖汉小米",
-    "慌啥子嘛教学来了",
-    "深圳市民给apec晚宴疯狂安利猪脚饭",
-    "女子得知被抱养辞职回农村陪养父母",
-    "apec工商领导人峰会今天聚焦哪些议题",
-    "小米回应雷军apec发言紧张",
-    "泰国正大集团董事长想买中国的电",
-    "身体有这些异常很可能是血管堵了",
-    "董明珠称格力已研发机器人十几年",
-    "深圳以暖心服务迎接亚太宾客",
-    "特朗普戴红领带开启亚洲行",
-    "小米辟谣汽车召回短信",
-    "janestreet/agent_skills",
-    "minireel/hghub",
-    "huamidev/gestaltx",
-    "kkkkhazix/agent-autoloop",
-    "deepseek-ai/chat-demo",
-    "tangerineturtle1/nx2navi",
-    "shanselman/gputaskman",
-    "jhaizhou-ops/s2arm",
-    "jenkinwoo/sheeridverify",
-    "govijr/terminal-mac",
     "普京抵达深圳",
     "大鹏展翅亚太扬帆",
     "韩国总统李在明抵达深圳",
@@ -20577,7 +20227,37 @@
     "saadkamal/opensky",
     "51bodila/quant-trading-math",
     "ace-music/ace-music-v1-flash",
-    "anshpay/simbox"
+    "anshpay/simbox",
+    "吴宜泽40张安达",
+    "苹果收紧apple账户限制",
+    "今年粮食总产量14447万亿斤",
+    "海南自贸港发布成绩单",
+    "詹姆斯再现双手滑翔暴扣",
+    "明天考研",
+    "恩德里克公开表态希望离开皇马",
+    "湄洲妈祖巡安泰国活动启幕",
+    "伦纳德接受左膝关节镜手术",
+    "挑战把自己p入复联5不被发现",
+    "今冬首个暴雪橙警来了",
+    "李斌明年计划部署近200家线下门店",
+    "离婚没谈拢男子踹死妻子抛尸",
+    "人民日报谈百万捐款实为1毛",
+    "实验显示充电器空插状态下仍在工作",
+    "专家控制血压戴帽子很重要",
+    "新一轮暴雪今晚抵达湖北",
+    "男子上厕所突发主动脉夹层",
+    "卢拉称去趟洗手间回来宣言就通过了",
+    "编造涉地震谣言多人被处罚",
+    "lymvista/deskdive",
+    "walidboulanouar/freefall",
+    "tiann/idroid",
+    "skuza-oss/vodka",
+    "hkuds/game-anything",
+    "51bodila/all-uncensored-ai",
+    "saadkamal/opensky",
+    "ritonchain/awesome-claude-trading",
+    "ace-music/ace-music-v1-flash",
+    "51bodila/quant-trading-math"
   ],
   "search_keywords": [
     {
@@ -50819,6 +50499,286 @@
       "source_name": "今日头条",
       "keyword": "王毅将主持召开中国-中亚外长会晤",
       "hot_value": 2829207
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "吴宜泽4:0张安达",
+      "hot_value": 11557774
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "苹果收紧Apple账户限制",
+      "hot_value": 11272507
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "今年粮食总产量1.4447万亿斤",
+      "hot_value": 11131151
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "詹姆斯再现双手滑翔暴扣",
+      "hot_value": 11101898
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "恩德里克公开表态希望离开皇马",
+      "hot_value": 10394429
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "明天考研",
+      "hot_value": 10356842
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "湄洲妈祖巡安泰国活动启幕",
+      "hot_value": 9140721
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "三星卷轴屏手机预计明年发布",
+      "hot_value": 9005633
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "伦纳德接受左膝关节镜手术",
+      "hot_value": 8072774
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "大主宰3神二代小队集结",
+      "hot_value": 7936999
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "云初令热度破万",
+      "hot_value": 7920225
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "挑战把自己p入复联5不被发现",
+      "hot_value": 7917450
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "编造涉地震谣言 多人被罚",
+      "hot_value": 7822832
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "76人111:108险胜独行侠",
+      "hot_value": 7806503
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "小朋友自己的事情要自己做",
+      "hot_value": 7804649
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "跨年我最想见的人",
+      "hot_value": 7803146
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "哈尔滨雪王越雕越有样",
+      "hot_value": 7800297
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "云初令破万全员发福利",
+      "hot_value": 7794970
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "羊年春晚吉祥物官宣",
+      "hot_value": 7791774
+    },
+    {
+      "date": "2026-12-18",
+      "source": "douyin",
+      "source_name": "抖音",
+      "keyword": "复联5蚁人给女儿打电话看哭了",
+      "hot_value": 7789908
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "今冬首个暴雪橙警来了",
+      "hot_value": 32044349
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "李斌：明年计划部署近200家线下门店",
+      "hot_value": 28994926
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "沃野“耕”新好“丰”景",
+      "hot_value": 26235694
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "日本通过新版“安保三文件”",
+      "hot_value": 23739037
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "莎拉遭罢免后首次公开现身",
+      "hot_value": 21479969
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "今日全市场共50股涨停",
+      "hot_value": 19435880
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "人民日报谈百万捐款实为1毛",
+      "hot_value": 17586311
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "央企高管泄露内幕给准女婿双双获刑",
+      "hot_value": 15912752
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "离婚没谈拢男子踹死妻子抛尸",
+      "hot_value": 14398454
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "普京喊话西方国家不要挑衅俄罗斯",
+      "hot_value": 13028260
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "编造涉地震谣言 多人被处罚",
+      "hot_value": 11788457
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "西南交大通报女生向店员泼咖啡",
+      "hot_value": 10666637
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "山东公安今年以来拦截涉诈现金4.4亿",
+      "hot_value": 9651572
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "高市在G20告了中国三状被无视",
+      "hot_value": 8733103
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "中央农村工作会议要求大力发展现代农业",
+      "hot_value": 7902039
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "新一轮暴雪今晚抵达湖北",
+      "hot_value": 7150060
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "男子上厕所突发主动脉夹层",
+      "hot_value": 6469642
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "卢拉称去趟洗手间回来宣言就通过了",
+      "hot_value": 5853974
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "一下雪就停课真的是孩子变娇气了吗",
+      "hot_value": 5296895
+    },
+    {
+      "date": "2026-12-18",
+      "source": "toutiao",
+      "source_name": "今日头条",
+      "keyword": "国产最大直径海底隧道盾构机长沙下线",
+      "hot_value": 4792829
     }
   ]
 }
