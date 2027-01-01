@@ -1,426 +1,6 @@
 {
   "records": [
     {
-      "date": "2026-12-01",
-      "title": "丁俊晖击败卡特进16强",
-      "normalized_title": "丁俊晖击败卡特进16强",
-      "url": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%87%BB%E8%B4%A5%E5%8D%A1%E7%89%B9%E8%BF%9B16%E5%BC%BA?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "吴宜泽6:5击败霍尔特晋级16强",
-      "normalized_title": "吴宜泽65击败霍尔特晋级16强",
-      "url": "https://www.douyin.com/search/%E5%90%B4%E5%AE%9C%E6%B3%BD6%3A5%E5%87%BB%E8%B4%A5%E9%9C%8D%E5%B0%94%E7%89%B9%E6%99%8B%E7%BA%A716%E5%BC%BA?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "等一场十二月的奇迹",
-      "normalized_title": "等一场十二月的奇迹",
-      "url": "https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "两京十五日带火于谦祠祭拜潮",
-      "normalized_title": "两京十五日带火于谦祠祭拜潮",
-      "url": "https://www.douyin.com/search/%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%B8%A6%E7%81%AB%E4%BA%8E%E8%B0%A6%E7%A5%A0%E7%A5%AD%E6%8B%9C%E6%BD%AE?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "全网爆火AI短剧工作流全公开",
-      "normalized_title": "全网爆火ai短剧工作流全公开",
-      "url": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E7%88%86%E7%81%ABAI%E7%9F%AD%E5%89%A7%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%85%A8%E5%85%AC%E5%BC%80?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "3名航天员平安抵达北京",
-      "normalized_title": "3名航天员平安抵达北京",
-      "url": "https://www.douyin.com/search/3%E5%90%8D%E8%88%AA%E5%A4%A9%E5%91%98%E5%B9%B3%E5%AE%89%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "又是一年退伍季",
-      "normalized_title": "又是一年退伍季",
-      "url": "https://www.douyin.com/search/%E5%8F%88%E6%98%AF%E4%B8%80%E5%B9%B4%E9%80%80%E4%BC%8D%E5%AD%A3?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "孙志洋任武汉市委书记",
-      "normalized_title": "孙志洋任武汉市委书记",
-      "url": "https://www.douyin.com/search/%E5%AD%99%E5%BF%97%E6%B4%8B%E4%BB%BB%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "即将迎来2026年盛大退场",
-      "normalized_title": "即将迎来2026年盛大退场",
-      "url": "https://www.douyin.com/search/%E5%8D%B3%E5%B0%86%E8%BF%8E%E6%9D%A52026%E5%B9%B4%E7%9B%9B%E5%A4%A7%E9%80%80%E5%9C%BA?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "赵怀真玩法升级爆料",
-      "normalized_title": "赵怀真玩法升级爆料",
-      "url": "https://www.douyin.com/search/%E8%B5%B5%E6%80%80%E7%9C%9F%E7%8E%A9%E6%B3%95%E5%8D%87%E7%BA%A7%E7%88%86%E6%96%99?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "金正恩乘专列离开平壤 启程访问中国",
-      "normalized_title": "金正恩乘专列离开平壤启程访问中国",
-      "url": "https://www.toutiao.com/trending/7713557161963605540/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "大学生扎堆回炉读技校",
-      "normalized_title": "大学生扎堆回炉读技校",
-      "url": "https://www.toutiao.com/trending/7713955995558723611/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "美银：明年油价将出现10至20美元溢价",
-      "normalized_title": "美银明年油价将出现10至20美元溢价",
-      "url": "https://www.toutiao.com/trending/7713175683169648650/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "官方通报12名师范生被口头解聘",
-      "normalized_title": "官方通报12名师范生被口头解聘",
-      "url": "https://www.toutiao.com/trending/7713962926206238783/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "这轮大回暖究竟有多罕见",
-      "normalized_title": "这轮大回暖究竟有多罕见",
-      "url": "https://www.toutiao.com/trending/7714006683059506730/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "巴航天员将在巴基斯坦全国巡回演讲",
-      "normalized_title": "巴航天员将在巴基斯坦全国巡回演讲",
-      "url": "https://www.toutiao.com/trending/7713825397151679002/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "全球九成机器狗来自中国意味着什么",
-      "normalized_title": "全球九成机器狗来自中国意味着什么",
-      "url": "https://www.toutiao.com/trending/7713989495795748378/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "金价深度回调背后",
-      "normalized_title": "金价深度回调背后",
-      "url": "https://www.toutiao.com/trending/7714102844839710262/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "U17世界杯淘汰赛首日亚洲三队覆没",
-      "normalized_title": "u17世界杯淘汰赛首日亚洲三队覆没",
-      "url": "https://www.toutiao.com/trending/7714044272408445478/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "专家：金正恩访华或谈三大重磅议题",
-      "normalized_title": "专家金正恩访华或谈三大重磅议题",
-      "url": "https://www.toutiao.com/trending/7713036739140505142/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "qianyiai/KuroCat",
-      "normalized_title": "qianyiai/kurocat",
-      "url": "https://github.com/qianyiai/KuroCat",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Leaf82770/windows-mica-backdrop-customizer",
-      "normalized_title": "leaf82770/windows-mica-backdrop-customizer",
-      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "xikhar/papercraft",
-      "normalized_title": "xikhar/papercraft",
-      "url": "https://github.com/xikhar/papercraft",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "quartzdev666/windows-pdf-editor",
-      "normalized_title": "quartzdev666/windows-pdf-editor",
-      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Marvisak/VIctory",
-      "normalized_title": "marvisak/victory",
-      "url": "https://github.com/Marvisak/VIctory",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "trustno1-coder/VIctory-NVIDIA",
-      "normalized_title": "trustno1-coder/victory-nvidia",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "xcl-dev/xcl",
-      "normalized_title": "xcl-dev/xcl",
-      "url": "https://github.com/xcl-dev/xcl",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "4lwayz/portwatch-vi",
-      "normalized_title": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "EL4CTEO/fast-anything",
-      "normalized_title": "el4cteo/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "AFK-surf/xnulinux",
-      "normalized_title": "afk-surf/xnulinux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "“中餐”申遗成功",
-      "normalized_title": "中餐申遗成功",
-      "url": "https://www.douyin.com/search/%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "金正恩抵达北京",
-      "normalized_title": "金正恩抵达北京",
-      "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "发展智能经济新形态新趋势",
-      "normalized_title": "发展智能经济新形态新趋势",
-      "url": "https://www.douyin.com/search/%E5%8F%91%E5%B1%95%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E5%BD%A2%E6%80%81%E6%96%B0%E8%B6%8B%E5%8A%BF?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "2026旅行最快乐瞬间",
-      "normalized_title": "2026旅行最快乐瞬间",
-      "url": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%9C%80%E5%BF%AB%E4%B9%90%E7%9E%AC%E9%97%B4?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "U17世界杯国少2:4塞尔维亚",
-      "normalized_title": "u17世界杯国少24塞尔维亚",
-      "url": "https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E5%B0%912%3A4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "亚冠北京国安0:1拉查武里",
-      "normalized_title": "亚冠北京国安01拉查武里",
-      "url": "https://www.douyin.com/search/%E4%BA%9A%E5%86%A0%E5%8C%97%E4%BA%AC%E5%9B%BD%E5%AE%890%3A1%E6%8B%89%E6%9F%A5%E6%AD%A6%E9%87%8C?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "让世界见识到中餐的厉害",
-      "normalized_title": "让世界见识到中餐的厉害",
-      "url": "https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "被泉州提线木偶戏惊艳到了",
-      "normalized_title": "被泉州提线木偶戏惊艳到了",
-      "url": "https://www.douyin.com/search/%E8%A2%AB%E6%B3%89%E5%B7%9E%E6%8F%90%E7%BA%BF%E6%9C%A8%E5%81%B6%E6%88%8F%E6%83%8A%E8%89%B3%E5%88%B0%E4%BA%86?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "天赐杯子默队战胜TCG",
-      "normalized_title": "天赐杯子默队战胜tcg",
-      "url": "https://www.douyin.com/search/%E5%A4%A9%E8%B5%90%E6%9D%AF%E5%AD%90%E9%BB%98%E9%98%9F%E6%88%98%E8%83%9CTCG?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "固体草莓奶茶挖着吃好上头",
-      "normalized_title": "固体草莓奶茶挖着吃好上头",
-      "url": "https://www.douyin.com/search/%E5%9B%BA%E4%BD%93%E8%8D%89%E8%8E%93%E5%A5%B6%E8%8C%B6%E6%8C%96%E7%9D%80%E5%90%83%E5%A5%BD%E4%B8%8A%E5%A4%B4?type=general",
-      "source": "douyin"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "中央决定任职 省委书记为何还要选举",
-      "normalized_title": "中央决定任职省委书记为何还要选举",
-      "url": "https://www.toutiao.com/trending/7714301361017766451/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "日本被美国敲了一笔大竹杠",
-      "normalized_title": "日本被美国敲了一笔大竹杠",
-      "url": "https://www.toutiao.com/trending/7713742240526647337/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "“中餐”申遗成功 带你解码中式生活",
-      "normalized_title": "中餐申遗成功带你解码中式生活",
-      "url": "https://www.toutiao.com/trending/7714222383502069298/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "24岁女主播深夜遭人入室杀害",
-      "normalized_title": "24岁女主播深夜遭人入室杀害",
-      "url": "https://www.toutiao.com/trending/7714115959069524518/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "青年学生每年新发艾滋超3000例",
-      "normalized_title": "青年学生每年新发艾滋超3000例",
-      "url": "https://www.toutiao.com/trending/7713967061341356594/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "英伟达准备把整柜超算塞进火箭上天",
-      "normalized_title": "英伟达准备把整柜超算塞进火箭上天",
-      "url": "https://www.toutiao.com/trending/7714333963736583689/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "美媒：中国大飞机全线进击",
-      "normalized_title": "美媒中国大飞机全线进击",
-      "url": "https://www.toutiao.com/trending/7714184153801867785/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "9岁和16岁孩子相继患上肾衰竭",
-      "normalized_title": "9岁和16岁孩子相继患上肾衰竭",
-      "url": "https://www.toutiao.com/trending/7714231088223126066/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "于东来余承东聚餐",
-      "normalized_title": "于东来余承东聚餐",
-      "url": "https://www.toutiao.com/trending/7714274586544013851/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "男子自测HIV阳性隐瞒7年",
-      "normalized_title": "男子自测hiv阳性隐瞒7年",
-      "url": "https://www.toutiao.com/trending/7714145095213826611/",
-      "source": "toutiao"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "QuixiAI/nvdriver",
-      "normalized_title": "quixiai/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "readmet3xt-lab/foxhound",
-      "normalized_title": "readmet3xt-lab/foxhound",
-      "url": "https://github.com/readmet3xt-lab/foxhound",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "normalized_title": "avaneesh-inamdar/stream-tube-desktop",
-      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "xcl-dev/xcl",
-      "normalized_title": "xcl-dev/xcl",
-      "url": "https://github.com/xcl-dev/xcl",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "4lwayz/portwatch-vi",
-      "normalized_title": "4lwayz/portwatch-vi",
-      "url": "https://github.com/4lwayz/portwatch-vi",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "EL4CTEO/fast-anything",
-      "normalized_title": "el4cteo/fast-anything",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "AFK-surf/xnulinux",
-      "normalized_title": "afk-surf/xnulinux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "alesha-pro/llm.asm",
-      "normalized_title": "alesha-pro/llmasm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "nexu-io/opengame",
-      "normalized_title": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "source": "github"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Reukix/Reloc",
-      "normalized_title": "reukix/reloc",
-      "url": "https://github.com/Reukix/Reloc",
-      "source": "github"
-    },
-    {
       "date": "2026-12-02",
       "title": "詹姆斯隔扣点燃全场",
       "normalized_title": "詹姆斯隔扣点燃全场",
@@ -18290,69 +17870,219 @@
       "normalized_title": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "军人家属证正式启用",
+      "normalized_title": "军人家属证正式启用",
+      "url": "https://www.douyin.com/search/%E5%86%9B%E4%BA%BA%E5%AE%B6%E5%B1%9E%E8%AF%81%E6%AD%A3%E5%BC%8F%E5%90%AF%E7%94%A8?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "羊年当然要做小羊美甲",
+      "normalized_title": "羊年当然要做小羊美甲",
+      "url": "https://www.douyin.com/search/%E7%BE%8A%E5%B9%B4%E5%BD%93%E7%84%B6%E8%A6%81%E5%81%9A%E5%B0%8F%E7%BE%8A%E7%BE%8E%E7%94%B2?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "2027年的第一条祝福",
+      "normalized_title": "2027年的第一条祝福",
+      "url": "https://www.douyin.com/search/2027%E5%B9%B4%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E7%A5%9D%E7%A6%8F?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "写给你的新年信",
+      "normalized_title": "写给你的新年信",
+      "url": "https://www.douyin.com/search/%E5%86%99%E7%BB%99%E4%BD%A0%E7%9A%84%E6%96%B0%E5%B9%B4%E4%BF%A1?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "我的法庭观察日记",
+      "normalized_title": "我的法庭观察日记",
+      "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E6%B3%95%E5%BA%AD%E8%A7%82%E5%AF%9F%E6%97%A5%E8%AE%B0?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "交换新年旅行愿望清单",
+      "normalized_title": "交换新年旅行愿望清单",
+      "url": "https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E6%96%B0%E5%B9%B4%E6%97%85%E8%A1%8C%E6%84%BF%E6%9C%9B%E6%B8%85%E5%8D%95?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "2027年元旦祝福语",
+      "normalized_title": "2027年元旦祝福语",
+      "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%83%E6%97%A6%E7%A5%9D%E7%A6%8F%E8%AF%AD?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "在冰雪世界迎接新的2027年",
+      "normalized_title": "在冰雪世界迎接新的2027年",
+      "url": "https://www.douyin.com/search/%E5%9C%A8%E5%86%B0%E9%9B%AA%E4%B8%96%E7%95%8C%E8%BF%8E%E6%8E%A5%E6%96%B0%E7%9A%842027%E5%B9%B4?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "法院裁定恒大地产集团破产",
+      "normalized_title": "法院裁定恒大地产集团破产",
+      "url": "https://www.douyin.com/search/%E6%B3%95%E9%99%A2%E8%A3%81%E5%AE%9A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E9%9B%86%E5%9B%A2%E7%A0%B4%E4%BA%A7?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "王牌对王牌第十季今日开播",
+      "normalized_title": "王牌对王牌第十季今日开播",
+      "url": "https://www.douyin.com/search/%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C%E7%AC%AC%E5%8D%81%E5%AD%A3%E4%BB%8A%E6%97%A5%E5%BC%80%E6%92%AD?type=general",
+      "source": "douyin"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "天安门放飞10000羽和平鸽",
+      "normalized_title": "天安门放飞10000羽和平鸽",
+      "url": "https://www.toutiao.com/trending/7725628626506547722/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "平陆运河，新年贺词为何提到这项工程",
+      "normalized_title": "平陆运河新年贺词为何提到这项工程",
+      "url": "https://www.toutiao.com/trending/7725734829756563494/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "129万抗癌针纳入医保后降价超100万",
+      "normalized_title": "129万抗癌针纳入医保后降价超100万",
+      "url": "https://www.toutiao.com/trending/7724663208174321702/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "中国最高薪本科专业已易主",
+      "normalized_title": "中国最高薪本科专业已易主",
+      "url": "https://www.toutiao.com/trending/7724208309066023462/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "潘晓婷两杆将2026打成2027",
+      "normalized_title": "潘晓婷两杆将2026打成2027",
+      "url": "https://www.toutiao.com/trending/7725706591882019355/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "媒体：全球都在等中国出关键矿产牌",
+      "normalized_title": "媒体全球都在等中国出关键矿产牌",
+      "url": "https://www.toutiao.com/trending/7725713122945843722/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "跨年晚会纯AI零真人",
+      "normalized_title": "跨年晚会纯ai零真人",
+      "url": "https://www.toutiao.com/trending/7725476269525303336/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "青岛保时捷女销售连夺4年全国销冠",
+      "normalized_title": "青岛保时捷女销售连夺4年全国销冠",
+      "url": "https://www.toutiao.com/trending/7725717900925977115/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "特朗普称没听说伊朗多地爆炸",
+      "normalized_title": "特朗普称没听说伊朗多地爆炸",
+      "url": "https://www.toutiao.com/trending/7725744090377096767/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "沈梦辰追星成功抱到张凌赫",
+      "normalized_title": "沈梦辰追星成功抱到张凌赫",
+      "url": "https://www.toutiao.com/trending/7725500003715891750/",
+      "source": "toutiao"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "pingdotgg/t3os",
+      "normalized_title": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "the-shop/mitnc",
+      "normalized_title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "fursonek/smooth",
+      "normalized_title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "anomalyco/bloodshot",
+      "normalized_title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "yetone/alma",
+      "normalized_title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "21ar/open-ui",
+      "normalized_title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "context-dot-dev/blood-browser",
+      "normalized_title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Bndrwe/bob",
+      "normalized_title": "bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "zhinea/tinydroid",
+      "normalized_title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "source": "github"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "everettjf/PocketNT",
+      "normalized_title": "everettjf/pocketnt",
+      "url": "https://github.com/everettjf/PocketNT",
+      "source": "github"
     }
   ],
   "sent_titles": [
-    "丁俊晖击败卡特进16强",
-    "吴宜泽65击败霍尔特晋级16强",
-    "等一场十二月的奇迹",
-    "两京十五日带火于谦祠祭拜潮",
-    "全网爆火ai短剧工作流全公开",
-    "3名航天员平安抵达北京",
-    "又是一年退伍季",
-    "孙志洋任武汉市委书记",
-    "即将迎来2026年盛大退场",
-    "赵怀真玩法升级爆料",
-    "金正恩乘专列离开平壤启程访问中国",
-    "大学生扎堆回炉读技校",
-    "美银明年油价将出现10至20美元溢价",
-    "官方通报12名师范生被口头解聘",
-    "这轮大回暖究竟有多罕见",
-    "巴航天员将在巴基斯坦全国巡回演讲",
-    "全球九成机器狗来自中国意味着什么",
-    "金价深度回调背后",
-    "u17世界杯淘汰赛首日亚洲三队覆没",
-    "专家金正恩访华或谈三大重磅议题",
-    "qianyiai/kurocat",
-    "leaf82770/windows-mica-backdrop-customizer",
-    "xikhar/papercraft",
-    "quartzdev666/windows-pdf-editor",
-    "marvisak/victory",
-    "trustno1-coder/victory-nvidia",
-    "xcl-dev/xcl",
-    "4lwayz/portwatch-vi",
-    "el4cteo/fast-anything",
-    "afk-surf/xnulinux",
-    "中餐申遗成功",
-    "金正恩抵达北京",
-    "发展智能经济新形态新趋势",
-    "2026旅行最快乐瞬间",
-    "u17世界杯国少24塞尔维亚",
-    "亚冠北京国安01拉查武里",
-    "让世界见识到中餐的厉害",
-    "被泉州提线木偶戏惊艳到了",
-    "天赐杯子默队战胜tcg",
-    "固体草莓奶茶挖着吃好上头",
-    "中央决定任职省委书记为何还要选举",
-    "日本被美国敲了一笔大竹杠",
-    "中餐申遗成功带你解码中式生活",
-    "24岁女主播深夜遭人入室杀害",
-    "青年学生每年新发艾滋超3000例",
-    "英伟达准备把整柜超算塞进火箭上天",
-    "美媒中国大飞机全线进击",
-    "9岁和16岁孩子相继患上肾衰竭",
-    "于东来余承东聚餐",
-    "男子自测hiv阳性隐瞒7年",
-    "quixiai/nvdriver",
-    "readmet3xt-lab/foxhound",
-    "avaneesh-inamdar/stream-tube-desktop",
-    "xcl-dev/xcl",
-    "4lwayz/portwatch-vi",
-    "el4cteo/fast-anything",
-    "afk-surf/xnulinux",
-    "alesha-pro/llmasm",
-    "nexu-io/opengame",
-    "reukix/reloc",
     "詹姆斯隔扣点燃全场",
     "火箭主场险胜猛龙登顶联盟第一",
     "空间站科学实验样品返回",
@@ -20905,7 +20635,37 @@
     "21ar/open-ui",
     "context-dot-dev/blood-browser",
     "bndrwe/bob",
-    "zhinea/tinydroid"
+    "zhinea/tinydroid",
+    "军人家属证正式启用",
+    "羊年当然要做小羊美甲",
+    "2027年的第一条祝福",
+    "写给你的新年信",
+    "我的法庭观察日记",
+    "交换新年旅行愿望清单",
+    "2027年元旦祝福语",
+    "在冰雪世界迎接新的2027年",
+    "法院裁定恒大地产集团破产",
+    "王牌对王牌第十季今日开播",
+    "天安门放飞10000羽和平鸽",
+    "平陆运河新年贺词为何提到这项工程",
+    "129万抗癌针纳入医保后降价超100万",
+    "中国最高薪本科专业已易主",
+    "潘晓婷两杆将2026打成2027",
+    "媒体全球都在等中国出关键矿产牌",
+    "跨年晚会纯ai零真人",
+    "青岛保时捷女销售连夺4年全国销冠",
+    "特朗普称没听说伊朗多地爆炸",
+    "沈梦辰追星成功抱到张凌赫",
+    "pingdotgg/t3os",
+    "the-shop/mitnc",
+    "fursonek/smooth",
+    "anomalyco/bloodshot",
+    "yetone/alma",
+    "21ar/open-ui",
+    "context-dot-dev/blood-browser",
+    "bndrwe/bob",
+    "zhinea/tinydroid",
+    "everettjf/pocketnt"
   ],
   "search_keywords": [
     {
